@@ -18514,11 +18514,11 @@
                 "tasks": [
                   {
                     "name": "Review",
-                    "status": "added"
+                    "status": "in-progress"
                   },
                   {
                     "name": "Routing",
-                    "status": "added"
+                    "status": "unstarted"
                   }
                 ]
               }
@@ -18531,7 +18531,7 @@
                 "tasks": [
                   {
                     "name": "Minor optimizations",
-                    "status": "added"
+                    "status": "completed"
                   }
                 ]
               },
@@ -18542,7 +18542,7 @@
                 "tasks": [
                   {
                     "name": "Fix mobile layout issues",
-                    "status": "added"
+                    "status": "completed"
                   }
                 ]
               },
@@ -18550,7 +18550,7 @@
                 "image_source": "mdb.jpg",
                 "image_name": "MDB logo",
                 "title": "Template",
-                "status": "added"
+                "status": "completed"
               }
             ],
             "concepts": [
@@ -18559,13 +18559,17 @@
                 "technology": "React"
               },
               {
+                "name": "Project architecture",
+                "technology": "Web development"
+              },
+              {
                 "name": "UI & UX design",
                 "technology": "MDB 5 & SCSS"
               }
             ],
             "working_time": {
-              "days": "",
-              "hours": "",
+              "days": "6",
+              "hours": "26",
               "notice": {}
             },
             "technologies": [
@@ -18588,6 +18592,10 @@
               {
                 "image": "mdb5.png",
                 "name": "MDBootstrap 5"
+              },
+              {
+                "image": "fontAwesome.png",
+                "name": "Font Awesome"
               },
               {
                 "image": "vite.png",
