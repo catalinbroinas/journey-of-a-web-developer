@@ -18639,11 +18639,11 @@
                 "tasks": [
                   {
                     "name": "Review",
-                    "status": "added"
+                    "status": "tasks-completed"
                   },
                   {
                     "name": "Routing",
-                    "status": "added"
+                    "status": "unstarted"
                   }
                 ]
               }
@@ -18656,7 +18656,7 @@
                 "tasks": [
                   {
                     "name": "improve strcture & architecture",
-                    "status": "added"
+                    "status": "tasks-completed"
                   }
                 ]
               },
@@ -18664,7 +18664,7 @@
                 "image_source": "modern-template.webp",
                 "image_name": "Modern template",
                 "title": "UI/UX design",
-                "status": "added"
+                "status": "completed"
               }
             ],
             "concepts": [
@@ -18673,13 +18673,17 @@
                 "technology": "React"
               },
               {
+                "name": "Project architecture",
+                "technology": "Web development"
+              },
+              {
                 "name": "UI & UX design",
                 "technology": "MDB 5 & SCSS"
               }
             ],
             "working_time": {
-              "days": "",
-              "hours": "",
+              "days": "5",
+              "hours": "22",
               "notice": {}
             },
             "technologies": [
