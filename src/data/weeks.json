@@ -18728,6 +18728,100 @@
                 "name": "gitHub"
               }
             ]
+          },
+          {
+            "week": 164,
+            "learning": [
+              {
+                "image": {
+                  "source": "react.png",
+                  "name": "React logo"
+                },
+                "title": "Learn",
+                "tasks": [
+                  {
+                    "name": "Review",
+                    "status": "added"
+                  }
+                ]
+              }
+            ],
+            "projects": [
+              {
+                "image_source": "gitHub-react-template.webp",
+                "image_name": "GitHub template",
+                "title": "GitHub template",
+                "tasks": [
+                  {
+                    "name": "improve strcture & architecture",
+                    "status": "added"
+                  }
+                ]
+              },
+              {
+                "image_source": "modern-template.webp",
+                "image_name": "Modern template",
+                "title": "UI/UX design",
+                "status": "added"
+              }
+            ],
+            "concepts": [
+              {
+                "name": "Component interaction",
+                "technology": "React"
+              },
+              {
+                "name": "UI & UX design",
+                "technology": "MDB 5 & SCSS"
+              }
+            ],
+            "working_time": {
+              "days": "",
+              "hours": "",
+              "notice": {}
+            },
+            "technologies": [
+              {
+                "image": "html-icon.png",
+                "name": "HTML 5"
+              },
+              {
+                "image": "sass-icon.png",
+                "name": "SASS"
+              },
+              {
+                "image": "javascript-icon.png",
+                "name": "JavaScript"
+              },
+              {
+                "image": "react.webp",
+                "name": "React"
+              },
+              {
+                "image": "mdb5.png",
+                "name": "MDBootstrap 5"
+              },
+              {
+                "image": "vite.png",
+                "name": "Vite"
+              },
+              {
+                "image": "npm.png",
+                "name": "npm"
+              },
+              {
+                "image": "json.png",
+                "name": "JSON"
+              },
+              {
+                "image": "git.png",
+                "name": "Git"
+              },
+              {
+                "image": "gitHub.png",
+                "name": "gitHub"
+              }
+            ]
           }
         ]
       }
