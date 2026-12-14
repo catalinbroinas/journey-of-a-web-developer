@@ -18741,7 +18741,7 @@
                 "tasks": [
                   {
                     "name": "Review",
-                    "status": "added"
+                    "status": "unstarted"
                   }
                 ]
               }
@@ -18754,7 +18754,7 @@
                 "tasks": [
                   {
                     "name": "improve strcture & architecture",
-                    "status": "added"
+                    "status": "completed"
                   }
                 ]
               },
@@ -18762,13 +18762,17 @@
                 "image_source": "modern-template.webp",
                 "image_name": "Modern template",
                 "title": "UI/UX design",
-                "status": "added"
+                "status": "completed"
               }
             ],
             "concepts": [
               {
-                "name": "Component interaction",
-                "technology": "React"
+                "name": "Project architecture",
+                "technology": "Web development"
+              },
+              {
+                "name": "SCSS architecture",
+                "technology": "SCSS"
               },
               {
                 "name": "UI & UX design",
@@ -18776,8 +18780,8 @@
               }
             ],
             "working_time": {
-              "days": "",
-              "hours": "",
+              "days": "6",
+              "hours": "24",
               "notice": {}
             },
             "technologies": [
